@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hemapradhishabalasubramanian"><img src="https://www.gitskins.com/api/section/hero?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian hero visual" /></a>
 </p>
 
-<p align="center"><b>Hema Pradhisha Balasubramanian</b> · Frontend or full-stack engineer<br/><sub>A Cloud Engineer passionate about building secure, scalable infrastructure and integrating AI into DevOps workflows.</sub></p>
+<p align="center"><b>Hema Pradhisha B</b> · Frontend or full-stack engineer<br/><sub>A Cloud Engineer passionate about building secure, scalable infrastructure and integrating AI into DevOps workflows.</sub></p>
 
 <p align="center"><a href="https://github.com/hemapradhishabalasubramanian">GitHub</a> · <a href="https://www.linkedin.com/in/hemapradhishabalasubramanian?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app">Website</a></p>
 
