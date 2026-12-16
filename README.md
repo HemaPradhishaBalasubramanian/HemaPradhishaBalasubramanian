@@ -1,151 +1,68 @@
-
-<div align="center">
-
-# 👋 Hi, I'm Hema Pradhisha Balasubramanian
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Cloud+%26+DevOps+Engineer;Frontend+Developer;Python+Developer;Networking+Enthusiast;Building+Scalable+Solutions+%E2%98%81%EF%B8%8F" />
-
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="350"/>
-
-### ☁️ *Clouds are the only thing I enjoy getting lost in.* 💙
-
-<img src="https://komarev.com/ghpvc/?username=HemaPradhishaBalasubramanian&label=Profile+Views&color=0ea5e9&style=for-the-badge"/>
-
-</div>
-
----
-
-### 💫 About Me
-
-👋 I'm a **Final-Year Computer Science Engineering Student** with a strong passion for Cloud Computing, DevOps, and Networking. 
-
-🚀 My primary focus is on building scalable cloud infrastructure and automating workflows. I love integrating AI into networking solutions to solve complex problems efficiently.
-
-🌱 I’m currently expanding my skill set by learning **Terraform, Jenkins, Kubernetes, and Azure** to deepen my DevOps expertise.
-
-☁️ *Fun Fact: "Clouds are the only thing I enjoy getting lost in."*
-
----
-
-### 🌐 Connect With Me
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/hemapradhisha">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:hemapradhi12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://hemapradhisha.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/HemaPradhishaBalasubramanian">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hemapradhishabalasubramanian"><img src="https://www.gitskins.com/api/section/hero?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian hero visual" /></a>
 </p>
 
----
+<p align="center"><b>Hema Pradhisha Balasubramanian</b> · Frontend or full-stack engineer<br/><sub>A Cloud Engineer passionate about building secure, scalable infrastructure and integrating AI into DevOps workflows.</sub></p>
 
-### 💻 Tech Stack
+<p align="center"><a href="https://github.com/hemapradhishabalasubramanian">GitHub</a> · <a href="https://www.linkedin.com/in/hemapradhishabalasubramanian?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app">Website</a></p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>☁️ Cloud & DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,jenkins,terraform,github" />
-    </td>
-    <td align="center" width="50%">
-      <h3>👨‍💻 Programming</h3>
-      <img src="https://skillicons.dev/icons?i=python,java,c,js" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🌐 Frontend & Backend</h3>
-      <img src="https://skillicons.dev/icons?i=react,html,css,mysql,firebase" />
-    </td>
-    <td align="center" width="50%">
-      <h3>🎨 Tools & Design</h3>
-      <img src="https://skillicons.dev/icons?i=figma,vscode,postman" />
-      <br>
-      <a href="https://www.canva.com/" target="_blank"><img src="https://img.icons8.com/fluency/48/canva.png" width="40" alt="Canva"/></a>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 Network Troubleshooting Assistant</h3>
-      <p align="center"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></p>
-      <p align="center">AI-powered assistant that analyzes network issues, finds root causes, and provides troubleshooting recommendations using LLMs, LangChain, and FAISS.</p>
-      <p align="center"><a href="https://github.com/HemaPradhishaBalasubramanian?tab=repositories"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🔐 Forensic Data Analytics (Published)</h3>
-      <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /></p>
-      <p align="center">Machine learning model for detecting malicious network traffic and anomalies using the CICIDS2017 dataset, Wireshark, and Nmap.</p>
-      <p align="center"><a href="https://github.com/HemaPradhishaBalasubramanian?tab=repositories"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top" colspan="2">
-      <h3 align="center">👁️ Eye Blink Controlled Video Player</h3>
-      <p align="center"><img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=mediapipe&logoColor=white" /></p>
-      <p align="center">A hands-free video player controlled through real-time eye blink detection using Python and OpenCV.</p>
-      <p align="center"><a href="https://github.com/HemaPradhishaBalasubramanian?tab=repositories"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" /></a></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 💼 Experience
-
-**☁️ Cloud Computing Intern | Postulate Infotech**
-- Gained hands-on experience with IaaS, PaaS & SaaS models.
-- Worked on Docker Containerization, AWS, and Firebase deployments.
-
-**🌐 Web Development Intern | Heal Bharat**
-- Developed responsive web designs using HTML, CSS, and JavaScript.
-- Optimized UI components for better user experience.
-
----
-
-### 🏅 Certifications
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IBM-Cloud_Computing_Fundamentals-blue?style=flat-square&logo=ibm" />
-  <img src="https://img.shields.io/badge/Deloitte-Australia_Tech_Simulation-86BC24?style=flat-square&logo=deloitte" />
-  <img src="https://img.shields.io/badge/IBM-SQL_for_Databases-blue?style=flat-square&logo=ibm" />
-  <img src="https://img.shields.io/badge/Microsoft-Excel_Basics-217346?style=flat-square&logo=microsoftexcel" />
-  <img src="https://img.shields.io/badge/WordPress-Website_Development-21759B?style=flat-square&logo=wordpress" />
+  <img src="https://www.gitskins.com/api/section/projects?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian projects visual" />
 </p>
 
----
+- [Network-Troubleshooting-Assistant-Using-LLM-](https://github.com/HemaPradhishaBalasubramanian/Network-Troubleshooting-Assistant-Using-LLM-) · ★ 1 — An intelligent Network Troubleshooting Assistant that leverages LLMs, Retrieval-Augmented Generation
+- [Forensic-Data-Analytics-for-Anomaly-Detection-in-Evolving-Networks-Using-Wireshark](https://github.com/HemaPradhishaBalasubramanian/Forensic-Data-Analytics-for-Anomaly-Detection-in-Evolving-Networks-Using-Wireshark) · ★ 1 — Network forensic analytics project using Wireshark and Python to detect anomalous traffic patterns a
+- [Fresher-portfolio](https://github.com/HemaPradhishaBalasubramanian/Fresher-portfolio) · ★ 0 — Fresher Portfolio | Final-Year B.E. Computer Science Student (2027) | Showcasing Projects, Technical
+- [tri9t-ct200-project](https://github.com/HemaPradhishaBalasubramanian/tri9t-ct200-project) · ★ 0
+- [Cloud-File-Storage-API-Mini-Google-Drive](https://github.com/HemaPradhishaBalasubramanian/Cloud-File-Storage-API-Mini-Google-Drive) · ★ 0 — Built a Dockerized file storage API using FastAPI and cloud object storage, with monitoring and logg
+- [Cloud_portfolio](https://github.com/HemaPradhishaBalasubramanian/Cloud_portfolio) · ★ 0 — Cloud Computing enthusiast focused on AWS, Azure, Docker, Linux, and cloud infrastructure. Building 
 
-### 📈 GitHub Analytics
+</details>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HemaPradhishaBalasubramanian&theme=tokyonight&hide_border=true&background=0D1117" />
-  <br><br>
-  
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian stack visual" />
+</p>
 
----
+</details>
 
-<div align="center">
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-### ⚡ Random Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&bg_color=0D1117&border_color=38BDF8" />
+<b>20</b> public repositories, <b>2</b> stars, <b>82</b> contributions in the last year, a longest streak of <b>2</b> days and <b>1</b> followers.
 
-**Thanks for visiting my profile! If you like my work, don't forget to ⭐ my repositories!**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian stats visual" />
+</p>
 
-</div>
-```
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=hemapradhishabalasubramanian&theme=neon" alt="hemapradhishabalasubramanian contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=hemapradhishabalasubramanian&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179526018%3Fu%3Da95228779b4fe93d0c7061a87a0a6af673977167%26v%3D4" alt="hemapradhishabalasubramanian social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Hema Pradhisha Balasubramanian · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hemapradhishabalasubramanian">GitSkins</a></sub></p>
